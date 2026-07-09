@@ -1,0 +1,31 @@
+# Screen
+WIDTH = 1200
+HEIGHT = 700
+FPS = 60
+
+# Physics
+GRAVITY = 9.81
+
+# World Scaling
+PIXELS_PER_METER = 8
+
+GROUND_HEIGHT = 80
+
+# Colors
+WHITE = (255,255,255)
+BLACK = (0,0,0)
+
+SKY = (170,220,255)
+GRASS = (60,180,75)
+
+RED = (220,30,30)
+GREEN = (40,180,40)
+BLUE = (40,100,255)
+
+DARK = (50,50,50)
+
+# Cannon
+CANNON_LENGTH = 45
+
+BALL_RADIUS = 8
+TARGET_RADIUS = 18
